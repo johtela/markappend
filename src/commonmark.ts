@@ -9,7 +9,6 @@
 import { StyledElement } from 'litscript/lib/src/custom-elem'
 import { elem, text, highlightWs  } from './helpers'
 import { appendMarkdown } from './parser'
-// @ts-ignore: CSS side-effect import has no type declarations
 import './commonmark.css'
 let loaded = import('./spec.json')
 /**
